@@ -1,0 +1,15 @@
+services:
+  api-camera:
+    build: .
+    container_name: api-camera
+    ports:
+      - "3012:3012"
+    networks:
+      - camera_net
+    volumes:
+      - ./uploads:/app/uploads
+    restart: unless-stopped
+
+networks:
+  camera_net:
+    driver: bridge

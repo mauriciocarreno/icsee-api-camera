@@ -1,0 +1,19 @@
+streams:
+  camera:
+    - onvif://tooru:Mauricio301q@192.168.0.137:8899
+
+  # Stream dedicado solo para backchannel/altavoz via DVRIP
+  speaker:
+    - dvrip://tooru:Mauricio301q@192.168.0.137:34567?channel=0&subtype=0&backchannel=1
+
+rtsp:
+  listen: ":8556"
+
+api:
+  listen: ":1986"
+
+log:
+  level: trace
+  dvrip: trace
+  streams: trace
+  api: trace
