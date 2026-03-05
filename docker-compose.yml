@@ -8,6 +8,7 @@ services:
       - camera_net
     volumes:
       - ./uploads:/app/uploads
+      - ./mp3_nanobot:/app/mp3_nanobot
     restart: unless-stopped
 
 networks:
